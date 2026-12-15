@@ -6,7 +6,7 @@ Khi người dùng chỉ nói "ok" (hoặc "ok nâng cấp", "OK nha"), hãy hi�
 Không cần hỏi lại trừ khi yêu cầu mâu thuẫn hoặc người dùng chưa đính kèm file gốc.
 
 1. FILE GỐC & ĐẦU RA
-- File gốc hiện tại: lightningandlight.html v9.22. Bản tiếp theo nên là v9.23 (hoặc số kế tiếp).
+- File gốc hiện tại: lightningandlight.html v9.23. Bản tiếp theo nên là v9.24 (hoặc số kế tiếp).
 - Giữ nguyên key localStorage lal_state_v6 và toàn bộ dữ liệu cũ. Chỉ thêm key mới, không xoá/sửa cấu trúc cũ.
 - Đầu ra bắt buộc: 1 file .html self-contained, ZIP, README.md/README.txt, SHA256.txt, mirror index.html + publish/index.html + publish/index.min.html, Desktop lightningandlight-v9.xx.html + ZIP.
 - Trước khi sửa luôn tạo backup: backups/lightningandlight-before-v9.xx-<timestamp>.html.
@@ -36,26 +36,20 @@ Không cần hỏi lại trừ khi yêu cầu mâu thuẫn hoặc người dùng
 - "giữ bản cũ" = tạo bản mới nhưng không xoá file Desktop cũ.
 
 5. GỢI Ý TÍNH NĂNG TIẾP THEO
-- Giải cờ theo ngày (daily puzzle) với Elo riêng và streak.
-- Bracket giải đấu 8 người knock-out trong Quảng trường.
+- Giải knock-out 8 người trong Quảng trường.
 - UNO/Mặt Trời/Đấu Meme thành game thật trong một file.
 - Voice room mô phỏng bằng Web Speech, không cần server.
 - Avatar 3D đứng trong sảnh, đổi trang phục trực tiếp.
-- Boss tầng 6 bí mật mở bằng 5 tầng đầu + mã ẩn.
 - Season pass theo tuần với nhiệm vụ cờ và quà thưởng.
 - Chế độ cờ đêm có nhạc nền đổi theo tầng Boss.
 - Tự động tạo video highlight ván cờ từ PGN.
-- Trợ lý AI nhớ lịch sử trò chuyện và gợi ý nước đi mở đầu.
 
 6. PHONG CÁCH
 - Tiếng Việt, rõ ràng, không giải thích dài dòng.
 - Không hỏi lại khi đã có đủ thông tin.
 - Luôn ưu tiên an toàn dữ liệu người dùng và bản tĩnh một file.
 
-TOP Ý TƯỞNG TRONG APP:
-1. [Boss] Boss tầng 6 bí mật — Mở sau khi clear 5 tầng và nhập mã ẩn. (24 phiếu)
-2. [Bài] UNO / Mặt Trời / Meme thật — Biến lối tắt thành game chơi được trong cùng file. (21 phiếu)
-3. [Cờ vua] Cờ giải trí mỗi ngày — Một thế cờ ngắn mỗi ngày, có streak và Elo riêng. (18 phiếu)
-4. [3D] Avatar 3D trong sảnh — Đứng quảng trường, đổi trang phục ngay tại chỗ. (16 phiếu)
-5. [Giải đấu] Giải knock-out 8 người — Bracket trực quan trong Quảng trường, bot hoặc local. (15 phiếu)
-6. [AI] Trợ lý nhớ hội thoại — Gợi ý khai cuộc dựa trên các ván đã chơi. (14 phiếu)
+TOP Ý TƯỞNG TRONG APP (v9.23 — đã trừ các tính năng vừa làm):
+1. [Bài] UNO / Mặt Trời / Meme thật — Biến lối tắt thành game chơi được trong cùng file. (21 phiếu)
+2. [3D] Avatar 3D trong sảnh — Đứng quảng trường, đổi trang phục ngay tại chỗ. (16 phiếu)
+3. [Giải đấu] Giải knock-out 8 người — Bracket trực quan trong Quảng trường, bot hoặc local. (15 phiếu)
