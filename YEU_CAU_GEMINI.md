@@ -6,7 +6,7 @@ Khi người dùng chỉ nói "ok" (hoặc "ok nâng cấp", "OK nha"), hãy hi�
 Không cần hỏi lại trừ khi yêu cầu mâu thuẫn hoặc người dùng chưa đính kèm file gốc.
 
 1. FILE GỐC & ĐẦU RA
-- File gốc hiện tại: lightningandlight.html v9.23. Bản tiếp theo nên là v9.24 (hoặc số kế tiếp).
+- File gốc hiện tại: lightningandlight.html v9.24. Bản tiếp theo nên là v9.25 (hoặc số kế tiếp).
 - Giữ nguyên key localStorage lal_state_v6 và toàn bộ dữ liệu cũ. Chỉ thêm key mới, không xoá/sửa cấu trúc cũ.
 - Đầu ra bắt buộc: 1 file .html self-contained, ZIP, README.md/README.txt, SHA256.txt, mirror index.html + publish/index.html + publish/index.min.html, Desktop lightningandlight-v9.xx.html + ZIP.
 - Trước khi sửa luôn tạo backup: backups/lightningandlight-before-v9.xx-<timestamp>.html.
@@ -49,7 +49,7 @@ Không cần hỏi lại trừ khi yêu cầu mâu thuẫn hoặc người dùng
 - Không hỏi lại khi đã có đủ thông tin.
 - Luôn ưu tiên an toàn dữ liệu người dùng và bản tĩnh một file.
 
-TOP Ý TƯỞNG TRONG APP (v9.23 — đã trừ các tính năng vừa làm):
+TOP Ý TƯỞNG TRONG APP (v9.24 — đã trừ các tính năng vừa làm):
 1. [Bài] UNO / Mặt Trời / Meme thật — Biến lối tắt thành game chơi được trong cùng file. (21 phiếu)
 2. [3D] Avatar 3D trong sảnh — Đứng quảng trường, đổi trang phục ngay tại chỗ. (16 phiếu)
 3. [Giải đấu] Giải knock-out 8 người — Bracket trực quan trong Quảng trường, bot hoặc local. (15 phiếu)
